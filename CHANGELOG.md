@@ -2,6 +2,21 @@
 
 All notable changes to ThorryOS are recorded here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning follows [SemVer](https://semver.org/).
 
+## [v0.2.28] — 2026-11-30
+
+### Removed
+
+- **No more AI attribution footer on drafted text.** `jira-ticket`, `jira-file`, `spike-wrap` and `spike-doc` no longer require a "Generated with Claude Code" footer on tickets, Slack notes or Confluence pages. AI involvement stays visible through the `Co-Authored-By: Claude` commit trailer only.
+- Affected: `thorry-jira/skills/jira-ticket`, `thorry-jira/skills/jira-file`, `thorry-jira/skills/spike-wrap`, `thorry-jira/commands/spike-doc.md`.
+
+### Changed
+
+- **`/pr-review` explains blocking items in plain language and length-checks drafted PR comments.** Each blocking finding gets a one-sentence what-breaks-for-whom summary, and any ad hoc PR comment drafted in the session is run through the style linter before it is shown.
+- **`/plan` checks EE import test CSVs against the import-CSV checklist** before showing local testing steps.
+- Affected: `thorry-pr-flow/commands/pr-review.md`, `thorry-pr-flow/commands/plan.md`.
+
+[v0.2.28]: https://github.com/mthorry/thorryos/releases/tag/v0.2.28
+
 ## [v0.2.27] — 2026-09-18
 
 ### Changed
